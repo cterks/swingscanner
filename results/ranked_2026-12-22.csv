@@ -1,0 +1,2 @@
+ticker,score,price,rsi14,pullback_pct_below_sma50,coil_ratio,rel_strength_pct_vs_spy,atr14,suggested_stop,suggested_target,risk_pct
+COST,0.5,1030.56005859375,44.3,-0.1,1.094,19.85,20.07,1000.46,1090.77,2.92
